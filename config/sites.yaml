@@ -1,0 +1,53 @@
+# AI Doctor - Site Configuration
+# Copy this file and customize for your environment.
+#
+# Each site defines:
+#   url:         Chat URL for a new session
+#   timeout:     Max seconds to wait for a response
+#   notes:       Any special requirements (login, etc.)
+
+sites:
+  deepseek:
+    name: DeepSeek
+    url: https://chat.deepseek.com/
+    timeout: 180
+    notes: Requires account login
+
+  claude:
+    name: Claude
+    url: https://claude.ai/new
+    timeout: 180
+    notes: Requires Anthropic account login
+
+  grok:
+    name: Grok
+    url: https://grok.com/
+    timeout: 120
+    notes: Quick mode available without login
+
+  chatgpt:
+    name: ChatGPT
+    url: https://chatgpt.com/
+    timeout: 120
+    notes: Requires OpenAI account login
+
+  gemini:
+    name: Gemini
+    url: https://gemini.google.com/app
+    timeout: 180
+    notes: Requires Google account login
+
+# Browser settings
+browser:
+  cdp_host: localhost
+  cdp_port: 9222
+  chrome_path: ""  # Leave empty for auto-detect
+  user_data_dir: "" # Leave empty for default profile
+
+# Chrome launch command template (customize for your OS)
+# Windows:
+#   chrome.exe --remote-debugging-port=9222 --user-data-dir=<profile_dir> --lang=zh-CN
+# macOS:
+#   /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --remote-debugging-port=9222
+# Linux:
+#   google-chrome --remote-debugging-port=9222
